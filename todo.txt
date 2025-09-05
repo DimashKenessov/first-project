@@ -1,1 +1,2 @@
 TODO: add tasks
+Пройти пару уроков по Git.
